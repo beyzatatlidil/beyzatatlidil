@@ -41,6 +41,8 @@ A collaborative research project evaluating privacy-related instruction followin
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-2563EB?style=flat-square)
 ![LightGBM](https://img.shields.io/badge/LightGBM-16A34A?style=flat-square)
 ![SHAP](https://img.shields.io/badge/SHAP-7C3AED?style=flat-square)
@@ -48,14 +50,33 @@ A collaborative research project evaluating privacy-related instruction followin
 
 ### Backend & Databases
 
-![Backend](https://skillicons.dev/icons?i=nodejs,mongodb&theme=dark)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark)
 
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-0284C7?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-171717?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
 
-### Development Tools
+### Web Development
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
+![Web](https://skillicons.dev/icons?i=html,css&theme=dark)
+
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
+
+### Systems Programming
+
+![POSIX](https://img.shields.io/badge/POSIX-334155?style=flat-square)
+![Multithreading](https://img.shields.io/badge/Multithreading-2563EB?style=flat-square)
+![IPC](https://img.shields.io/badge/IPC-0F766E?style=flat-square)
+![Shared Memory](https://img.shields.io/badge/Shared%20Memory-7C3AED?style=flat-square)
+![Semaphores](https://img.shields.io/badge/Semaphores-475569?style=flat-square)
+
+### Development, Testing & Deployment
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,bash,docker&theme=dark)
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 
 ## Research & Engineering Interests
 
